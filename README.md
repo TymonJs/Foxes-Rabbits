@@ -2,7 +2,7 @@
 
 A predator-prey ecosystem simulation written in Go using Ebiten.
 
-![example.png](https://github.com/TymonJs/forest/blob/main/images/example.png)
+![example.png](https://github.com/TymonJs/lisy/blob/main/images/example.png)
 
 ## How It Works
 
